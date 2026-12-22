@@ -1,5 +1,7 @@
 # Vehir Platform
 
+> **Documentation applies to generation 2971.** Update this number when revising the documentation for a newer generation.
+
 Vehir Platform is an experimental AI-native computing environment designed around agent–computer interaction. In the same way that conventional systems use human–computer interaction principles to make computing accessible to people, Vehir designs the entire software environment around the needs of AI agents.
 
 Its interfaces and tooling are designed around structured, discoverable input and output that AI agents can use directly. Vehir explores how the software environment itself can be made more convenient for machine reasoning, rather than treating agent support only as an additional interface over existing workflows.
