@@ -1,0 +1,1 @@
+{"tool-request-policy-tree-rejected":{"message":"The request does not follow a complete path in the published tool policy tree.","remediation":"Use the reason and field in detail to correct the request or repair the explicitly declared tool policy."}}

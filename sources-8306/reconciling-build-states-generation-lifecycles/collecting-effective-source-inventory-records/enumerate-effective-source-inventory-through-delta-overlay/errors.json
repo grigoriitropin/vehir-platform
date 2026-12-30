@@ -1,0 +1,1 @@
+{"effective-source-universe-merge-failed":{"message":"The published base and editable source delta could not be merged into one source inventory.","remediation":"Inspect the reported source location and restore consistent anchor markers, package overrides and removal markers."}}

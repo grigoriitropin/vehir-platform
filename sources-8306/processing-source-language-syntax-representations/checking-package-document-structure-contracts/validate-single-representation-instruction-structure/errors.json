@@ -1,0 +1,30 @@
+{
+  "instruction_entry_not_object": {
+    "message": "an execution_instructions element is not a JSON object",
+    "remediation": "replace the malformed element with one instruction object containing instruction_type and its required fields"
+  },
+  "instruction_type_key_missing": {
+    "message": "an instruction object omits its required instruction_type key",
+    "remediation": "add instruction_type using one of the compiler-supported instruction identifiers"
+  },
+  "instruction_type_value_not_text": {
+    "message": "an instruction object's instruction_type value is not textual",
+    "remediation": "replace instruction_type with a JSON string naming a supported instruction"
+  },
+  "conditional_branch_condition_form_count_invalid": {
+    "message": "a conditional_branch declares both condition_operation and condition_type, or declares neither",
+    "remediation": "provide exactly one condition form: condition_operation for string equality or condition_type for numeric comparison"
+  },
+  "conditional_branch_condition_operation_unsupported": {
+    "message": "a conditional_branch condition_operation is not string_equals",
+    "remediation": "set condition_operation to string_equals or use condition_type numeric_compare instead"
+  },
+  "conditional_branch_condition_type_unsupported": {
+    "message": "a conditional_branch condition_type is not numeric_compare",
+    "remediation": "set condition_type to numeric_compare or use condition_operation string_equals instead"
+  },
+  "instruction_type_unsupported": {
+    "message": "instruction_type names an instruction unsupported by the compiler schema",
+    "remediation": "replace the reported instruction_type with a supported instruction identifier or add its complete compiler implementation"
+  }
+}

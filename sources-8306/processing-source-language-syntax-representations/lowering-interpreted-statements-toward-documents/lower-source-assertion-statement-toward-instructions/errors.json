@@ -1,0 +1,6 @@
+{
+  "assertion-failed": {
+    "message": "source assertion condition evaluated to false",
+    "remediation": "correct the asserted condition or the values producing it"
+  }
+}

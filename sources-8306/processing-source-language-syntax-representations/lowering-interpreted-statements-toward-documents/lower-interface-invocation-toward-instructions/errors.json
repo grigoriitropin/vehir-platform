@@ -1,0 +1,10 @@
+{
+  "ipy-interface-invocation-invalid": {
+    "message": "interface invocation statement shape is invalid",
+    "remediation": "write invoke-interface <target-interface>(<input-expression>) with exactly three members"
+  },
+  "ipy-interface-input-expression-unsupported": {
+    "message": "interface invocation input expression is not a supported variable or literal",
+    "remediation": "pass a variable reference or a literal as the interface invocation input"
+  }
+}

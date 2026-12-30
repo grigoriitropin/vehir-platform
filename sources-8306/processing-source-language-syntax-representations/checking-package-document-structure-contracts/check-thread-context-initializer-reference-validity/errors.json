@@ -1,0 +1,1 @@
+{"thread-context-initializer-invalid":{"message":"A thread context initializer must be a nonempty function-name string accompanied by a context.","remediation":"Provide the context field and a nonempty context_initializer function name, or omit the initializer."}}

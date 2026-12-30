@@ -1,0 +1,6 @@
+{
+  "traffic-dataset-record-write-incomplete": {
+    "message": "traffic dataset record bytes were not written completely",
+    "remediation": "treat the record as absent and retry the operation after restoring writable dataset storage"
+  }
+}

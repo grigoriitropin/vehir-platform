@@ -1,0 +1,6 @@
+{
+  "literal-declaration-expansion-context-output-sequence-missing": {
+    "message": "the literal declaration expansion context does not carry an instruction output sequence",
+    "remediation": "pass a context built by the concise expansion context constructor that owns an instructions sequence"
+  }
+}

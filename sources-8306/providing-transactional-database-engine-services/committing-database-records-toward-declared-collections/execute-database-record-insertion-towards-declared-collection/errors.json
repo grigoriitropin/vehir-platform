@@ -1,0 +1,1 @@
+{"database_service_record_write_failed":{"message":"the new database record could not be written into the declared collection storage","remediation":"confirm the collection storage context, the record identifier directory and the segment writer accept the new record, and that the record mapping carries every field the collection field contract declares"}}

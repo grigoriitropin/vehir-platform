@@ -1,0 +1,1 @@
+{"build_type":"library","description":"Return the Boolean parameter unchanged for cross-package IPY signature checks.","functions":[["fn","probing-interpreted-boolean-parameter-return-supplier-implementation",[["param","flag","bool"]],"bool",[["return",["var","flag"]]]]]}

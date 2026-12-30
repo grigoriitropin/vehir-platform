@@ -1,0 +1,1 @@
+{"database_service_connection_intake_failed":{"message":"the request carried by the database service connection could not be read or decoded into one document value","remediation":"confirm the client writes one complete JSON request document within the declared maximum request octets and keeps the connection open until the whole request is written"}}

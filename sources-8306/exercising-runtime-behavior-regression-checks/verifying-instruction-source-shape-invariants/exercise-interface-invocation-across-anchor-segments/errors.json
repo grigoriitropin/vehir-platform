@@ -1,0 +1,1 @@
+{"interface-exercise-request-invalid":{"message":"The interface exercise request is invalid.","remediation":"Call the tool with an empty argument object."},"interface-exercise-output-failed":{"message":"The interface exercise result could not be assembled.","remediation":"Inspect the document-value assembly operation and retry after repairing it."}}

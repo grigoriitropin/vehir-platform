@@ -10,34 +10,14 @@ the paths used below. Do not overwrite or merge existing content without
 the user's approval.
 
 The release archive is not a binary-only distribution. It contains the
-complete IPM source tree together with the native artifacts needed to
+complete source tree together with the native artifacts needed to
 bootstrap that exact generation. The source is available under
 `generations/N/sources/` before any Vehir component is started. The same
-IPM source tree is also mirrored in the repository under `sources-N/` for
-inspection without downloading the archive. The release tarball remains the
-authoritative copy — the repo mirror may lag.
+source tree is mirrored in the repository under `sources-N/` for
+inspection without downloading the archive. The release tarball remains
+the authoritative copy — the repo mirror may lag.
 
-1. DOWNLOAD AND EXTRACT
-
-   Choose a published generation from the releases page. Throughout this
-   guide, replace `N` with that generation number.
-
-   Download N.tar.gz from the releases page:
-   https://github.com/grigoriitropin/vehir-platform/releases
-
-   Then extract:
-
-   tar -xzf ~/N.tar.gz -C ~
-
-
-2. READ THE GUIDE
-
-   You MUST read ~/generations/N/etc/DEV-GUIDE.md before proceeding. This is
-   not optional. If you skip this and something breaks, this is the first file
-   you will need.
-
-
-3. CREATE THE VEHIR STORE ROOT
+1. CHOOSE THE VEHIR STORE ROOT
 
    Ask the user where the Vehir store should be installed. Recommend the
    default:
@@ -51,52 +31,51 @@ authoritative copy — the repo mirror may lag.
    any configuration file. If the user gives a path with ~ (tilde),
    resolve it to the actual home directory path first.
 
-   The chosen location is the Vehir store root. After this step its
-   relevant layout is:
+   mkdir -p <chosen-location>
+
+
+2. DOWNLOAD AND EXTRACT
+
+   Choose a published generation from the releases page. Throughout this
+   guide, replace `N` with that generation number.
+
+   Download N.tar.gz from the releases page:
+   https://github.com/grigoriitropin/vehir-platform/releases
+
+   Extract the entire archive directly into the store root, stripping the
+   top-level `N/` directory:
+
+   tar -xzf ~/N.tar.gz --strip-components=1 -C <chosen-location>
+
+   Keep all extracted directories (`generations/N/`, `objects/`,
+   `source-objects/`, and `database-pool/`) in `<chosen-location>` —
+   omitting any of them (such as `database-pool/`) will break startup.
+
+
+3. CREATE current SYMLINK
+
+   ln -sfn generations/N <chosen-location>/current
+
+   The store root layout is now:
 
        <INSTALL_ROOT>/
        ├── current -> generations/N
-       └── generations/
-           └── N/
+       ├── generations/
+       │   └── N/
+       ├── objects/
+       ├── source-objects/
+       └── database-pool/
 
    `current` must be inside `<INSTALL_ROOT>`. It is the stable entry point
-   to the active generation: the service, MCP configuration, and persistent
-   agent instruction all refer to `<INSTALL_ROOT>/current/...`.
-   Generations are immutable and reconciliation may promote a later one.
+   to the active generation: the service refers to `<INSTALL_ROOT>/current/...`
+   rather than a numbered generation. Generations are immutable and
+   reconciliation may promote a later one.
    `current` is the atomic selector for the active known-good generation.
    Do not point services directly at `generations/N` and do not place
    `current` outside the store root.
 
-   Move only the extracted `generations/` directory into the store root.
-   Other store directories are created automatically when reconciliation
-   needs them.
 
-   Then:
-
-   mkdir -p <chosen-location>
-   mv ~/generations <chosen-location>/
-
-
-4. CREATE current SYMLINK
-
-   ln -sf generations/N <chosen-location>/current
-
-
-5. FIX HARDCODED PATHS
-
-   The generation was built on a machine where the home directory was
-   /home/vehir. Config files under <chosen-location>/current/etc/ may
-   contain this path and will not work on your machine.
-
-   Search for the hardcoded path:
-
-   grep -r '/home/vehir' <chosen-location>/current/etc/
-
-   Replace every occurrence with your actual home directory. The exact
-   command depends on your username — verify before running.
-
-
-6. SYSTEMD SERVICE
+4. SYSTEMD SERVICE
 
    Check whether `~/.config/systemd/user/` exists. If it does not, create it.
    Do not modify any existing files in that directory.
@@ -109,7 +88,7 @@ authoritative copy — the repo mirror may lag.
 
    [Service]
    Type=simple
-   ExecStart=<chosen-location>/current/libexec/loader '{"launch-kernel-objects-following-bootconfig":{"config":"<chosen-location>/current/etc/boot-launch.json"}}'
+   ExecStart=<chosen-location>/current/libexec/execute-compact-binary-originating-matching-manifest '{"config":"@/current/etc/boot-launch.json"}'
    Restart=always
    RestartSec=2
 
@@ -122,43 +101,49 @@ authoritative copy — the repo mirror may lag.
    systemctl --user enable --now vehir-kernel
    systemctl --user status vehir-kernel
 
+   Journal verbosity is configured in
+   `<chosen-location>/current/etc/journal.json` (`{"verbosity": 0..5}`,
+   default `2`; `0` disables normal entries). Changes take effect on
+   the next write without restarting the service.
 
-7. MCP INTEGRATION
+
+5. MCP INTEGRATION
 
    The MCP server listens on 127.0.0.1, port configured in
    <chosen-location>/current/etc/mcp/listen.json
    (default: 8765 = edge_port_hi*256 + edge_port_lo = 34*256 + 61).
 
-   All Vehir capabilities are exposed as a single MCP tool (vehir-shell).
+   All Vehir capabilities are exposed as a single MCP tool (`shell`) over
+   Streamable HTTP at `http://127.0.0.1:<port>/`.
 
-   -- Identify your agent --
+   -- Authentication --
 
-   If you know which agent you are running in, read the corresponding file
-   in <chosen-location>/current/etc/integrations/mcp/ completely before
-   changing any configuration. If you do not know, ask the user which agent
-   they are using, then read the corresponding file.
+   Every HTTP request requires a Bearer token header:
 
-   Integration-guide configurations are examples of valid Vehir settings,
-   not files to overwrite verbatim. Preserve unrelated MCP servers,
-   permissions, settings, and project-specific rules. Merge only the
-   Vehir-related entries after reading the existing configuration and
-   creating a backup.
+       Authorization: Bearer <token>
 
-   Do not apply lockdown while reading the integration guide. Use a
-   no-lockdown configuration for the initial MCP connection, then follow the
-   setup flow below.
+   On first start of `vehir-kernel`, the MCP server automatically generates
+   this token at:
 
-   If there is no file for your agent, read an existing one to understand
-   the pattern, then apply the same principles using your agent's own docs.
+       <chosen-location>/secrets/mcp-access-token
 
-   Available guides:
+   (mode 0600 inside a 0700 directory). Read this file to configure your
+   agent's MCP HTTP headers, and do not print the token to logs or share it.
 
-   - claude-code.md — Claude Code
-   - opencode.md   — OpenCode
+   -- Client configuration --
+
+   Configure Vehir as an HTTP MCP server using your agent client's own
+   configuration format, pointing to `http://127.0.0.1:<port>/` with the
+   `Authorization: Bearer <token>` header.
+
+   Preserve unrelated MCP servers, permissions, settings, and
+   project-specific rules. Merge only the Vehir-related entries after
+   reading the existing configuration and creating a backup. Do not apply
+   lockdown before verifying the initial MCP connection.
 
    -- Setup flow --
 
-   Use this sequence regardless of which integration guide you read:
+   Use this sequence regardless of which agent client you use:
 
    1. Check for existing config files at the relevant locations.
    2. Ask the user which scope to use, whether to apply lockdown, and how
@@ -188,9 +173,12 @@ authoritative copy — the repo mirror may lag.
    5. Ask the user to restart the agent so the MCP connection takes
       effect.
    6. After restart, verify the MCP connection works. Call the Vehir
-      tool with {help: null} — it must return a list of available
-      tools. If it does not, stop and fix the connection before
-      continuing.
+      `shell` tool with:
+
+      {"request": {"tool": "render-public-capability-catalog-entry-details", "operation": "list"}}
+
+      It must return the list of available capabilities. If it does not,
+      stop and fix the connection before continuing.
    7. Once the MCP connection works, delete the downloaded archive:
 
       rm ~/N.tar.gz
@@ -202,20 +190,23 @@ authoritative copy — the repo mirror may lag.
       which instruction file and scope to use, such as `AGENTS.md`,
       `CLAUDE.md`, or the client's equivalent. The instruction should say:
 
-      Before working with Vehir, read
-      `<chosen-location>/current/etc/DEV-GUIDE.md` and follow it.
+      Interact with the Vehir store at `<chosen-location>` only through
+      the Vehir MCP `shell` tool — do not modify files under the store
+      directly. Discover available capabilities and their request
+      contracts at runtime via `render-public-capability-catalog-entry-details`.
 
    9. If the user requested it, apply the permission lockdown and
       pre-approve the Vehir MCP tool so it runs without prompting.
    10. Ask the user to restart the agent again so the persistent instruction
       and permission lockdown take effect.
-   11. After restart, call Vehir with {help: null} again. If it fails, stop
+   11. After restart, call `render-public-capability-catalog-entry-details`
+       (`operation: "list"`) through `shell` again. If it fails, stop
        and ask the user to restore the backed-up client configuration or
        remove only the Vehir lockdown rules. Do not bypass the restriction
        through another host-side tool.
 
 
-8. IF SOMETHING GOES WRONG
+6. IF SOMETHING GOES WRONG
 
    If the installation fails partway through, do not leave the system
    in a half-configured state.

@@ -1,0 +1,1 @@
+{"request_schema_derivation_invalid":{"message":"a capability request schema could not be derived from the declared contract calls","remediation":"check that every contract call carries a resolvable field name, type and required flag"}}

@@ -1,0 +1,10 @@
+{
+  "reconcile-analysis-failed": {
+    "message": "analysis phase returned no result",
+    "remediation": "check the error ring for compiler errors"
+  },
+  "reconcile-manifest-invalid": {
+    "message": "declared-build-state manifest could not be parsed",
+    "remediation": "verify the manifest is valid JSON"
+  }
+}

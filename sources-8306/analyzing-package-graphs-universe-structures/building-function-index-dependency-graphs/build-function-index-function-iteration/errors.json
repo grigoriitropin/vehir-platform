@@ -1,0 +1,6 @@
+{
+  "duplicate_function_definition": {
+    "message": "function name is defined in more than one package",
+    "remediation": "ensure every function name is defined in exactly one package across the universe"
+  }
+}

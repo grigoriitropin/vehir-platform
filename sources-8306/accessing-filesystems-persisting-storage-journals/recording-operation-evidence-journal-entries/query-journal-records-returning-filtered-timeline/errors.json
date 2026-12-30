@@ -1,0 +1,1 @@
+{"query-journal-request-invalid":{"message":"the journal query request is invalid","remediation":"provide a valid request object with supported fields"},"query-journal-current-root-missing":{"message":"failed to resolve current root directory","remediation":"ensure current symlink is valid"}}

@@ -1,0 +1,6 @@
+{
+  "generation-text-output-file-open-failed": {
+    "message": "the analysis worker failed to open a generation output file for writing",
+    "remediation": "verify the generation directory exists and is writable and the filename is valid"
+  }
+}

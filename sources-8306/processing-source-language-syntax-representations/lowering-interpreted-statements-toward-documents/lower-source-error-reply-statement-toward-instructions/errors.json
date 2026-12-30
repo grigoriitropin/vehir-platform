@@ -1,0 +1,10 @@
+{
+  "ipy-error-detail-expression-unsupported": {
+    "message": "IPY error detail is not a supported string expression",
+    "remediation": "use a string literal or a declared string variable as the optional error detail"
+  },
+  "ipy-error-statement-invalid": {
+    "message": "IPY error statement has an invalid shape or catalog code",
+    "remediation": "use an error statement containing one textual catalog code and at most one string detail expression"
+  }
+}

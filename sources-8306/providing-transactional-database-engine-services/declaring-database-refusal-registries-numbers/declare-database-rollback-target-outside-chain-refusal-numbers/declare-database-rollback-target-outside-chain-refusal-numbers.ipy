@@ -1,0 +1,1 @@
+{"build_type":"library","description":"Declare refusal number -353 for rollback target outside active chain within reserved rollback range 345 through 353. Names and messages belong only to the tool layer.","functions":[["fn","resolve-database-rollback-target-outside-chain-refusal-number",[],"i64",[["return",["lit",-353]]]]]}

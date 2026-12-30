@@ -1,0 +1,1 @@
+{"database_collection_contract_assembly_failed":{"message":"the declared field contracts of the named collection could not be assembled with their value family labels","remediation":"declare the missing field contract entries for this namespace and collection, or read a collection that the catalogue actually declares"}}

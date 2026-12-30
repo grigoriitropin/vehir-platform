@@ -1,0 +1,6 @@
+{
+  "orphan_result_key": {
+    "message": "orphan result key",
+    "remediation": "provide both result_type and result_assignment_variable together or neither"
+  }
+}

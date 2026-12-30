@@ -1,0 +1,6 @@
+{
+  "render-compiler-instruction-reference-request-contract-invalid": {
+    "message": "the render-compiler-instruction-reference request could not be decoded into a JSON object",
+    "remediation": "send one valid empty JSON object as the request, as documented in the tool contract"
+  }
+}

@@ -1,0 +1,1 @@
+{"package-source-naming-policy-rejected":{"message":"The candidate package contains identifiers rejected by the reconcile naming policy.","remediation":"Use the reported entity kinds and names to correct every package and function identifier before retrying. Apply the registered abbreviation policy shared with reconcile."}}

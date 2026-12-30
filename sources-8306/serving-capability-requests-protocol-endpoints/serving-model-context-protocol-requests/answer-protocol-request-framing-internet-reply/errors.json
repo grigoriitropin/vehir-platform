@@ -1,0 +1,10 @@
+{
+  "protocol-response-stream-write-incomplete": {
+    "message": "the protocol response could not be written completely to the client stream",
+    "remediation": "treat the response as unacknowledged, close the connection, and retry the request through a fresh connection"
+  },
+  "protocol-current-generation-snapshot-unavailable": {
+    "message": "the protocol responder could not snapshot the generation serving the request",
+    "remediation": "verify that current points to a complete generation and retry the request"
+  }
+}

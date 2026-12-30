@@ -1,0 +1,1 @@
+{"effective-source-snapshot-capture-failed":{"message":"The effective source inventory could not be captured in its owned snapshot directory.","remediation":"Inspect the reported snapshot stage and retry while retaining the source delta."}}

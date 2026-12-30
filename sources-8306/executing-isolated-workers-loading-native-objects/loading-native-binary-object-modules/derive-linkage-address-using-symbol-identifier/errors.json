@@ -1,0 +1,26 @@
+{
+  "runtime_linker_code_region_missing": {
+    "message": "the runtime linker has no executable code region after initialization",
+    "remediation": "fix per-thread linker initialization so g_ld_region contains a valid mapped code shelf before importing objects"
+  },
+  "runtime_linker_name_map_missing": {
+    "message": "the runtime linker has no name-to-offset mapping after initialization",
+    "remediation": "fix per-thread linker initialization so g_ld_map contains an allocated mapping document"
+  },
+  "runtime_linker_loaded_object_sequence_missing": {
+    "message": "the runtime linker has no loaded-object sequence after initialization",
+    "remediation": "fix per-thread linker initialization so g_ld_loaded contains an allocated sequence before counting loaded objects"
+  },
+  "runtime_linker_library_directory_missing": {
+    "message": "the runtime linker has no loader library directory",
+    "remediation": "propagate the active generation objlib directory into g_ld_libdir before resolving a name"
+  },
+  "runtime_linker_requested_name_missing": {
+    "message": "the runtime linker was asked to resolve a null package name",
+    "remediation": "pass a non-null canonical package or entry name to link-name-returning-address"
+  },
+  "runtime_linker_requested_name_missing_after_import": {
+    "message": "the runtime linker imported the requested name but its name-to-offset map still lacks that name",
+    "remediation": "verify the named object exists in objlib and that closure import records every placed object in g_ld_map"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "pseudo-python-function-append-failed": {
+    "message": "a parsed function could not be appended to the package function sequence",
+    "remediation": "inspect sequence ownership and sibling links for corruption"
+  },
+  "pseudo-python-function-clone-failed": {
+    "message": "a parsed pseudo-Python function could not be structurally cloned",
+    "remediation": "inspect the parser result for malformed or cyclic document links"
+  },
+  "pseudo-python-function-parser-next-cursor-missing": {
+    "message": "the function parser result omits its next cursor",
+    "remediation": "fix the function parser so every success and failure result includes next"
+  },
+  "pseudo-python-function-parser-returned-no-node": {
+    "message": "the function parser returned neither a function node nor a nested error",
+    "remediation": "fix the malformed declaration or parser result contract"
+  },
+  "pseudo-python-function-parser-returned-null": {
+    "message": "the function parser returned null instead of a structured result",
+    "remediation": "fix the parser failure path so it returns node, next, and an error reply when applicable"
+  },
+  "pseudo-python-no-functions": {
+    "message": "the pseudo-Python package source contains no def or worker declarations",
+    "remediation": "provide at least one complete declaration; a package needs at least one of: def name(params) -> i64: with an indented body, or worker name(param): with an indented body; package variables alone are not enough"
+  },
+  "pseudo-python-parser-error-reply-missing": {
+    "message": "a nested parser signaled failure without a textual catalog-backed error reply",
+    "remediation": "fix the nested parser so every failure carries error_reply"
+  },
+  "pseudo-python-parser-no-progress": {
+    "message": "a parser invocation returned without advancing the token cursor",
+    "remediation": "fix the malformed construct or parser branch so success always consumes at least one token"
+  },
+  "pseudo-python-token-record-missing": {
+    "message": "the token sequence contains a missing token record",
+    "remediation": "fix the tokenizer or sequence ownership so every indexed token exists"
+  },
+  "pseudo-python-token-stream-ended-before-eof": {
+    "message": "the token stream ended without an explicit EOF record",
+    "remediation": "fix the tokenizer to append EOF or provide an untruncated token sequence"
+  },
+  "pseudo-python-token-type-missing": {
+    "message": "a token record lacks its textual type member",
+    "remediation": "fix token construction so every token contains type, text, and line"
+  },
+  "pseudo-python-token-sequence-invalid": {
+    "message": "the tokenizer result supplied to the pseudo-Python function parser is not a sequence",
+    "remediation": "fix tokenizer output construction so the parser receives a JSON sequence of token records"
+  },
+  "pseudo-python-package-parser-returned-null": {
+    "message": "the package-assignment parser returned null instead of a structured result",
+    "remediation": "fix the package parser failure path so it returns node, next, and an error reply when applicable"
+  },
+  "pseudo-python-package-parser-returned-no-node": {
+    "message": "the package-assignment parser returned neither a node nor a nested error",
+    "remediation": "fix the malformed package declaration or parser result contract"
+  },
+  "pseudo-python-package-parser-next-cursor-missing": {
+    "message": "the package-assignment parser result omits its next cursor",
+    "remediation": "fix the package parser so every success and failure result includes next"
+  },
+  "pseudo-python-package-append-failed": {
+    "message": "a parsed package variable pair could not be appended to the package_variables sequence",
+    "remediation": "inspect sequence ownership and sibling links for corruption"
+  }
+}

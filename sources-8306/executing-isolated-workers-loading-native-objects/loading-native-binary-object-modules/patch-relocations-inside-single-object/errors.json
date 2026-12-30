@@ -1,0 +1,6 @@
+{
+  "native_symbol_unresolved": {
+    "message": "relocation target symbol is not present in the loaded closure",
+    "remediation": "ensure the symbol is defined by some object reachable from the entry, or fix the relocation target name"
+  }
+}

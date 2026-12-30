@@ -1,0 +1,1 @@
+{"native-transfer-instruction-construction-failed":{"message":"A typed native copy could not be fully constructed.","remediation":"Preserve both local declarations and report any allocation or member construction failure before serialization."}}

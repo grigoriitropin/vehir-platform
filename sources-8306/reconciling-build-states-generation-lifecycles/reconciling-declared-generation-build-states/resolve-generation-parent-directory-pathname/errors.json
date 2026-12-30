@@ -1,0 +1,6 @@
+{
+  "name_policy_violation": {
+    "message": "name violates the naming policy",
+    "remediation": "rename so every hyphen or underscore separated word has at least five letters or is an allowlisted abbreviation and the name has at least five such words"
+  }
+}

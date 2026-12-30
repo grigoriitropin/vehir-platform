@@ -1,0 +1,1 @@
+{"database_storage_directory_hierarchy_build_failed":{"message":"the declared storage directory hierarchy could not be established for the collection","remediation":"inspect the reported descriptor or operating system reason, confirm the store tree is writable, and confirm the pathname mapping carries every declared directory member"}}

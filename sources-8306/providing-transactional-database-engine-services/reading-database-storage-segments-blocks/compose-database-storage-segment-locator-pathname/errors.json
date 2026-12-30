@@ -1,0 +1,1 @@
+{"database_storage_segment_locator_composition_failed":{"message":"the segment file locator pathname could not be composed from the declared prefix label and the segment serial","remediation":"confirm the engine settings declare a segment file prefix label and confirm the segments directory pathname reached the composer intact"}}

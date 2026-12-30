@@ -1,0 +1,1 @@
+{"pseudo-python-parameter-declaration-invalid":{"message":"a function parameter declaration is neither a bare identifier nor an identifier annotated with a type","remediation":"write the parameter as a bare name, or as name followed by a colon and a declared primitive type annotation"}}

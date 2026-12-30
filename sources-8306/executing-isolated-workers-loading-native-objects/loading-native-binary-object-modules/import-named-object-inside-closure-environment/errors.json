@@ -1,0 +1,6 @@
+{
+  "import-named-object-worklist-overflow": {
+    "message": "the linker import-closure worklist allocation failed while seeding a new root dependency",
+    "remediation": "reduce the dependency-closure fan-out, or free memory and retry the import"
+  }
+}

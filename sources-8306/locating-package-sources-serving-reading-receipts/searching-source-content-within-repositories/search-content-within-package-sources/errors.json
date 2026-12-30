@@ -1,0 +1,6 @@
+{
+  "search-text-missing-fields": {
+    "message": "search-text-in-package-sources request is missing required fields",
+    "remediation": "provide a query string and either roots (array of source directories) or files (array of file paths)"
+  }
+}

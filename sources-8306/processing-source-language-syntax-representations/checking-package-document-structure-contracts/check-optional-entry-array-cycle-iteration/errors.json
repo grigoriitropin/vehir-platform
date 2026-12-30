@@ -1,0 +1,6 @@
+{
+  "optional-schema-entry-not-object": {
+    "message": "an entry in an optional schema-controlled array is not an object",
+    "remediation": "replace every array entry with an object matching the referenced schema definition"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "ipy-worker-function-invalid": {
+    "message": "IPY worker function form is invalid",
+    "remediation": "declare worker as name, one request parameter name, and one statement body sequence"
+  }
+}

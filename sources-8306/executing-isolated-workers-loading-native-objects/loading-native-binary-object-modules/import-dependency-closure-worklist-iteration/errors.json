@@ -1,0 +1,6 @@
+{
+  "native_object_missing": {
+    "message": "native object file for a required symbol was not found in the lib directory",
+    "remediation": "ensure every relocation target has an object file named by its symbol in the loader lib directory"
+  }
+}

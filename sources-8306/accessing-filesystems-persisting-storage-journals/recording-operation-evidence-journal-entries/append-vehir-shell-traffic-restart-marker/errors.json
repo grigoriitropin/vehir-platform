@@ -1,0 +1,6 @@
+{
+  "mcp-boot-generation-snapshot-unavailable": {
+    "message": "the MCP service could not resolve the generation receiving its boot evidence",
+    "remediation": "verify that current points to a complete generation with a writable runtime evidence directory"
+  }
+}

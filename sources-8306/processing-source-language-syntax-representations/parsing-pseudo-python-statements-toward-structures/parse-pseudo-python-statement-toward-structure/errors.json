@@ -1,0 +1,10 @@
+{
+  "pseudo-python-statement-kind-unsupported": {
+    "message": "a statement starts with a token that does not match any supported statement form",
+    "remediation": "supported statements: name = expression, return expression, if (cond): ... else: ..., while (cond): ..., for (init; cond; step): ..., break, continue, assert expression, abort \"code\" (, detail), launch cycle target(argument), pass, package name = expression"
+  },
+  "pseudo-python-statement-route-prefix-not-allowed": {
+    "message": "a [route] prefix is renderer output, not source: remove the bracket prefix from the statement",
+    "remediation": "do not paste rendered text back into source or new_code; write the statement without the [0], [1.body.2] style prefix"
+  }
+}

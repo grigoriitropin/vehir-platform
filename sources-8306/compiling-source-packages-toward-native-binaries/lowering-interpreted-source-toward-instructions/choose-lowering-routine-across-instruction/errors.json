@@ -1,0 +1,6 @@
+{
+  "unknown_instruction_type": {
+    "message": "the native lowering dispatcher received an instruction_type for which no lowering routine exists",
+    "remediation": "correct the malformed instruction type or add and register the missing lowering routine before compiling the package"
+  }
+}

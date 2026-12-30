@@ -1,0 +1,1 @@
+{"build_type":"library","description":"shr32 split into its own package (store leg; split from sha256-math)","functions":[["fn","bitwise-shift-right-thirtytwo-positions-implementation",["x","n"],"i64",[["=","t1",[">>",["var","x"],["var","n"]]],["=","res",["&",["var","t1"],["lit",4294967295]]],["return",["var","res"]]]]]}

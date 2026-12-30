@@ -1,0 +1,1 @@
+{"database_storage_segment_descriptor_open_failed":{"message":"the append-only storage segment could not be opened for reading and appending at the derived locator pathname","remediation":"inspect the operating system reason behind the descriptor failure, confirm the storage directory hierarchy exists, and confirm the store tree is writable by the engine process"}}

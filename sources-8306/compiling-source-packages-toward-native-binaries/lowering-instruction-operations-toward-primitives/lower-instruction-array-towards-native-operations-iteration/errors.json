@@ -1,0 +1,14 @@
+{
+  "instruction_lowering_step_budget_exhausted": {
+    "message": "instruction-array lowering exhausted the configured per-function step budget before completing",
+    "remediation": "split or simplify the reported function, or increase the measured lowering budget only after verifying the package is legitimately larger"
+  },
+  "instruction_lowering_worklist_record_truncated": {
+    "message": "the instruction-lowering worklist contains fewer than four cells for its next task record",
+    "remediation": "fix the worklist producer so every task pushes exactly type, a, b, and c before advancing g_wl_top"
+  },
+  "instruction_lowering_worklist_record_type_unsupported": {
+    "message": "the instruction-lowering worklist contains a task type other than array-step, jump, or label",
+    "remediation": "fix the worklist producer to emit only task types 1, 2, or 3"
+  }
+}

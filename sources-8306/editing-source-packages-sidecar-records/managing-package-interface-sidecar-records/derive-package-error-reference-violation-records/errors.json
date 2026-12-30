@@ -1,0 +1,1 @@
+{"package-error-reference-source-analysis-failed":{"message":"the package source could not be read or searched for error reference analysis","remediation":"verify the package exists in current sources with a readable native source file before requesting its error references"}}

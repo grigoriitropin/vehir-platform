@@ -1,0 +1,1 @@
+{"database_storage_segment_descriptor_release_failed":{"message":"the storage segment descriptor could not be closed cleanly after the block round completed","remediation":"inspect the operating system reason behind the close failure and confirm the descriptor was not already released by an earlier ownership transfer"}}

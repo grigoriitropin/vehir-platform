@@ -1,0 +1,14 @@
+{
+  "ipy-worker-cycle-unsupported": {
+    "message": "IPY worker launch cycle is not supported",
+    "remediation": "use tail-chain; streaming as-completed launch is not exposed through IPY"
+  },
+  "ipy-worker-input-expression-unsupported": {
+    "message": "IPY worker launch input expression is unsupported",
+    "remediation": "use a declared variable or literal as the tail-chain worker input"
+  },
+  "ipy-worker-launch-invalid": {
+    "message": "IPY worker launch statement is invalid",
+    "remediation": "declare launch with tail-chain cycle, target worker name, and one supported input expression"
+  }
+}

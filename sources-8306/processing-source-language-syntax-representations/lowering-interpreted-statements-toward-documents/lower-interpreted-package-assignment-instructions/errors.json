@@ -1,0 +1,14 @@
+{
+  "package-variable-assignment-target-undeclared": {
+    "message": "the package-level assignment targets a variable that has not been declared",
+    "remediation": "declare the package variable before assigning to it"
+  },
+  "package-variable-assignment-type-mismatch": {
+    "message": "the package-level assignment value type does not match the declared package variable type",
+    "remediation": "change the assigned expression or declaration so both types match"
+  },
+  "package-variable-assignment-expression-unsupported": {
+    "message": "the package-level assignment uses an expression form unsupported by package-variable lowering",
+    "remediation": "use a supported literal or variable expression, or extend package-assignment lowering for the reported expression head"
+  }
+}

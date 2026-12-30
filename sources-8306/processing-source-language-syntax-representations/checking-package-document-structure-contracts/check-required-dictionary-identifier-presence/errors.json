@@ -1,0 +1,26 @@
+{
+  "schema_key_value_not_text": {
+    "message": "a schema-validated key carries a value that is not textual",
+    "remediation": "replace the named key value with a JSON string required by its schema entry"
+  },
+  "schema_key_value_not_number": {
+    "message": "a schema-validated key carries a value that is not numeric",
+    "remediation": "replace the named key value with a JSON number required by its schema entry"
+  },
+  "schema_key_value_not_array": {
+    "message": "a schema-validated key carries a value that is not an array",
+    "remediation": "replace the named key value with a JSON array required by its schema entry"
+  },
+  "schema_key_value_not_object": {
+    "message": "a schema-validated key carries a value that is not an object",
+    "remediation": "replace the named key value with a JSON object required by its schema entry"
+  },
+  "required_schema_key_missing": {
+    "message": "an object omits a key required by its schema entry",
+    "remediation": "add the named key with the value type required by the schema"
+  },
+  "schema_requirement_code_unsupported": {
+    "message": "the schema catalog uses an unsupported requirement code",
+    "remediation": "replace the reported requirement code with one of x, s, n, a, o, ?s, or ?a"
+  }
+}

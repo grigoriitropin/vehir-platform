@@ -1,0 +1,6 @@
+{
+  "structure-definition-entry-not-object": {
+    "message": "a struct_definitions member is not an object",
+    "remediation": "replace every struct_definitions member with an object describing one structure"
+  }
+}

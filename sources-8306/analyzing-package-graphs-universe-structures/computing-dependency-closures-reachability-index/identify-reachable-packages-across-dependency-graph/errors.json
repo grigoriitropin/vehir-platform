@@ -1,0 +1,18 @@
+{
+  "ipy_compilation_not_supported": {
+    "message": "compilation target was found only as an IPY source package, which this direct compilation path does not support",
+    "remediation": "target the derived IPM package instead, or let reconcile materialize the IPY source into derived packages before compiling"
+  },
+  "unknown_target_package": {
+    "message": "target package name not found in universe",
+    "remediation": "verify that the target package exists in one of the provided root directories"
+  },
+  "reachable-package-function-unresolved": {
+    "message": "a worklist function name was not present in the universe function index, or its package declares no function_definitions, or it is not named inside function_definitions",
+    "remediation": "verify every referenced function name is defined by a reachable package; add the missing package to one of the root directories"
+  },
+  "reachable-package-callee-unresolved": {
+    "message": "a called function name was not present in the universe function index during dependency closure expansion",
+    "remediation": "ensure the callee function is defined by some object reachable from the entry, or fix the invocation target name"
+  }
+}

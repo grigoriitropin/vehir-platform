@@ -1,0 +1,1 @@
+{"hidden-editable-directory-cleanup-failed":{"message":"The editable directory could not be cleaned after its removal transition.","remediation":"Inspect the reported removal marker or directory; do not remove the marker until transition recovery is complete."}}

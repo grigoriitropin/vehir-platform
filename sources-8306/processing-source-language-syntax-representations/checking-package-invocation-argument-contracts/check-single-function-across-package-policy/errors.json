@@ -1,0 +1,6 @@
+{
+  "package_must_define_one_function": {
+    "message": "package function_definitions must contain exactly one function",
+    "remediation": "split the package so it defines exactly one function; one function equals one package"
+  }
+}

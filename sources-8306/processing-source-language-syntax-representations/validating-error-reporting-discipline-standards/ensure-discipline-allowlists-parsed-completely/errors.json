@@ -1,0 +1,14 @@
+{
+  "enforcement_exit_allowlist_json_invalid": {
+    "message": "the embedded allowlist for permitted process termination sites is not valid JSON",
+    "remediation": "fix error-termination-allowlist-json-document so it returns one valid allowlist document"
+  },
+  "enforcement_stderr_allowlist_json_invalid": {
+    "message": "the embedded allowlist for permitted raw stderr writers is not valid JSON",
+    "remediation": "fix error-stderr-allowlist-json-document-content so it returns one valid allowlist document"
+  },
+  "enforcement_raw_io_allowlist_json_invalid": {
+    "message": "the embedded allowlist for permitted raw input readers is not valid JSON",
+    "remediation": "fix error-rawio-reading-allowlist-json-document so it returns one valid allowlist document"
+  }
+}

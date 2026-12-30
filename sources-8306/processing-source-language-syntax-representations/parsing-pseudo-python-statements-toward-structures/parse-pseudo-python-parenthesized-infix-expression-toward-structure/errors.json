@@ -1,0 +1,42 @@
+{
+  "pseudo-python-infix-left-parser-returned-null": {
+    "message": "the primary-expression parser returned no result for the left side of a parenthesized infix expression",
+    "remediation": "repair primary-expression dispatch at the reported left-expression cursor"
+  },
+  "pseudo-python-infix-left-expression-missing": {
+    "message": "the left side of a parenthesized infix expression produced no expression node",
+    "remediation": "provide a supported expression before the operator"
+  },
+  "pseudo-python-infix-left-next-cursor-missing": {
+    "message": "the left expression result has no next-cursor member",
+    "remediation": "repair the responsible primary-expression parser result contract"
+  },
+  "pseudo-python-infix-operator-token-missing": {
+    "message": "the parenthesized expression ends before an operator or closing parenthesis",
+    "remediation": "add a supported infix operator and right expression, or close the grouped expression"
+  },
+  "pseudo-python-infix-operator-kind-invalid": {
+    "message": "the token between parenthesized operands is neither an operator symbol nor an operator keyword",
+    "remediation": "use a supported symbolic operator, and, or, or close a grouped expression"
+  },
+  "pseudo-python-infix-right-parser-returned-null": {
+    "message": "the primary-expression parser returned no result for the right side of an infix expression",
+    "remediation": "repair primary-expression dispatch at the reported right-expression cursor"
+  },
+  "pseudo-python-infix-right-expression-missing": {
+    "message": "the infix operator has no supported right-hand expression",
+    "remediation": "add one supported expression after the operator"
+  },
+  "pseudo-python-infix-right-next-cursor-missing": {
+    "message": "the right expression result has no next-cursor member",
+    "remediation": "repair the responsible primary-expression parser result contract"
+  },
+  "pseudo-python-infix-closing-parenthesis-missing": {
+    "message": "the parenthesized infix expression ends before its closing parenthesis",
+    "remediation": "add the matching right parenthesis"
+  },
+  "pseudo-python-infix-closing-token-invalid": {
+    "message": "the token after the right operand is not the required closing parenthesis",
+    "remediation": "remove trailing tokens inside the expression or add the matching right parenthesis"
+  }
+}

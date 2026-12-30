@@ -1,12 +1,12 @@
 # Vehir Platform
 
-> **Documentation applies to generation 2971.** Update this number when revising the documentation for a newer generation.
+> **Documentation applies to generation [8306](https://github.com/grigoriitropin/vehir-platform/releases/tag/8306).** Update this number when revising the documentation for a newer generation.
 
 Vehir Platform is an experimental AI-native computing environment designed around agent–computer interaction. In the same way that conventional systems use human–computer interaction principles to make computing accessible to people, Vehir designs the entire software environment around the needs of AI agents.
 
 Its interfaces and tooling are designed around structured, discoverable input and output that AI agents can use directly. Vehir explores how the software environment itself can be made more convenient for machine reasoning, rather than treating agent support only as an additional interface over existing workflows.
 
-The current implementation provides the foundations of this environment, including structured agent tools, IPM packages, native compilation and loading, content-addressed generations, reconciliation, and supervised services. The platform is still under active development.
+The current implementation provides the foundations of this environment, including structured MCP capabilities, IPM and IPY packages, self-hosting native x86-64 compilation and loading, content-addressed immutable generations, declarative reconciliation with verification gates, supervised services, and structured journaling. The platform is still under active development.
 
 ## System requirements
 
@@ -34,7 +34,7 @@ to be directly usable by agents:
 - Structured input and output reduce reliance on free-form text parsing.
 - Self-discoverable tools — the system tells the agent what it can do.
 - Machine-readable errors with remediation hints.
-- The source language (IPM) is designed for machine writing and verification, not manual editing.
+- Source languages (IPM and IPY) are designed for machine writing, structured patching, and static verification.
 - Declarative build — the agent declares desired state; the system reconciles.
 
 Some features are still under development and may not yet be complete.
@@ -45,31 +45,35 @@ Vehir is more than an agent tool server. It combines several layers into
 one self-hosting platform:
 
 - **User-space microkernel and worker runtime.** The kernel launches and
-  manages workers using arenas, shared memory, and doorbell-based
-  coordination. Managed services use the same worker model.
-- **Self-hosting native compiler.** IPM packages are compiled directly to
-  x86-64 native code. The compiler builds itself, with fixpoint verification
-  across generations.
+  manages workers using reclaimed memory arenas, shared memory, and
+  doorbell-based coordination. Managed services use the same worker model.
+- **Self-hosting native compiler.** IPM and IPY packages are compiled
+  directly to x86-64 native code. The compiler builds itself.
 - **Native loading.** Vehir resolves object closures, applies relocations,
   and loads its own compiled artifacts without relying on a conventional
   application runtime.
 - **Content-addressed storage.** Sources and compiled objects are addressed
-  by digest, deduplicated, and recorded in immutable generations.
+  by digest, deduplicated, and recorded in immutable generations with
+  verified lineage and rollback.
 - **Declarative reconciliation.** A declared build state and package graph
   are transformed into a verified generation, followed by an atomic
   `current` switch.
 - **Code-derived agent tools.** MCP operations, request contracts, help, and
   request validation are derived from the tool implementations rather than
-  maintained as separate handwritten interfaces.
-- **Whole-universe enforcement.** Cross-package analysis checks structural
-  and policy invariants before a generation is promoted.
+  maintained as separate handwritten interfaces, and served over a
+  loopback-only HTTP endpoint with Bearer token authentication.
+- **Whole-universe verification.** Cross-package static analysis checks
+  structural, type, and policy invariants before a generation is promoted,
+  progressing from `warning` through `ratchet` (no new regressions while
+  existing debt shrinks) to `active` (fail-closed), complemented by a
+  runtime verification suite.
 
 ## Source availability
 
 This GitHub repository contains documentation and a convenience mirror of
-the latest generation's IPM source tree. Release archives are the
+the latest generation's source tree. Release archives are the
 authoritative distribution: every published release (`N.tar.gz`) contains
-the complete IPM source tree together with native artifacts. The same
+the complete source tree together with native artifacts. The same
 sources are mirrored in the repo under `sources-N/` for browsing without
 downloading the archive, but the repo mirror may lag behind the latest
 release.

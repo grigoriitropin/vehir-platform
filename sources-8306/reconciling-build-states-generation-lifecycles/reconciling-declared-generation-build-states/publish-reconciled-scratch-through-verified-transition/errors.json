@@ -1,0 +1,1 @@
+{"editing-scratch-generation-directory-transition-failed":{"message":"The editing scratch could not complete its guarded generation transition.","remediation":"Inspect the reported stage and preserve any recovery delta. Retry only after restoring the complete editing scratch."}}

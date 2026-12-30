@@ -1,0 +1,1 @@
+{"database_storage_frame_layout_declaration_decode_failed":{"message":"the declared storage frame layout constants could not be decoded or lack the requested constant member","remediation":"confirm the layout declaration payload is valid JSON and declares every frame width and value tag the codec asks for"}}

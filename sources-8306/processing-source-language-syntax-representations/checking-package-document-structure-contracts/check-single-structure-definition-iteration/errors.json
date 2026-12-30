@@ -1,0 +1,6 @@
+{
+  "field_not_an_object": {
+    "message": "a struct definition field entry is not a JSON object",
+    "remediation": "ensure every field entry within field_definitions is a JSON object"
+  }
+}

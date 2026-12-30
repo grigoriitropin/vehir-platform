@@ -1,0 +1,6 @@
+{
+  "ipy_statement_tag_unknown": {
+    "message": "IPY statement head tag is not recognized",
+    "remediation": "use one of the supported statement tags: =, return, if, while, for, break, continue, assert, error, launch"
+  }
+}

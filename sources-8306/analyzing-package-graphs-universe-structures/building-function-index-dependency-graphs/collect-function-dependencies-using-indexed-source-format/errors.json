@@ -1,0 +1,6 @@
+{
+  "unresolved_function": {
+    "message": "called function is not defined in any known package",
+    "remediation": "add the missing package to one of the root directories so that the function can be resolved"
+  }
+}

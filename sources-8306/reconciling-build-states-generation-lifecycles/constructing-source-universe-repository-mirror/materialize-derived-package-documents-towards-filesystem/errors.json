@@ -1,0 +1,18 @@
+{
+  "derived-package-directory-create-failed": {
+    "message": "could not create the directory for a derived package beneath the generation-local derived root",
+    "remediation": "verify the derived-objects root is writable and the package directory name is valid"
+  },
+  "derived-package-file-open-failed": {
+    "message": "could not open the derived package .ipm file for writing",
+    "remediation": "verify the package directory exists and the .ipm path is writable"
+  },
+  "derived-package-file-write-incomplete": {
+    "message": "the written byte count does not match the rendered package length",
+    "remediation": "verify the destination is writable and not out of space; the partial file was closed but not removed"
+  },
+  "derived-package-file-close-failed": {
+    "message": "could not close the derived package .ipm file after writing",
+    "remediation": "verify the file descriptor is valid; this is usually a kernel issue"
+  }
+}

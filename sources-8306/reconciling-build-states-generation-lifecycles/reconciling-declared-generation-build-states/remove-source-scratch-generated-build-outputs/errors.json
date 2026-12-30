@@ -1,0 +1,1 @@
+{"editing-scratch-build-output-cleanup-failed":{"message":"Generated scratch build outputs could not be removed safely.","remediation":"Inspect the reported entry and recover any preserved source delta before retrying the build."}}

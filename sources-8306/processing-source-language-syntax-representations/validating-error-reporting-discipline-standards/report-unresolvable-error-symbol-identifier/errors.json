@@ -1,0 +1,6 @@
+{
+  "unresolvable_error_name_argument": {
+    "message": "error name argument is not a resolvable string literal",
+    "remediation": "pass the error name as a string variable declared in the calling function or forward a function parameter"
+  }
+}

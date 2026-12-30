@@ -1,0 +1,1 @@
+{"editable-directory-delta-move-failed":{"message":"The directory move could not be committed in the editing delta.","remediation":"Inspect the reported move or rollback stage and retain both source data and removal markers until recovery is complete."}}

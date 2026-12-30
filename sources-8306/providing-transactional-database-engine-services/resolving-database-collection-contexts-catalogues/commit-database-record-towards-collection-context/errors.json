@@ -1,0 +1,1 @@
+{"database_record_commit_failed":{"message":"the engine could not commit one record into the open collection storage","remediation":"reopen the collection context and reissue the commit with a record that satisfies the declared field contracts and block budgets"}}

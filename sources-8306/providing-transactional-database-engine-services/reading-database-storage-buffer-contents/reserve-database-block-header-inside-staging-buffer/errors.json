@@ -1,0 +1,1 @@
+{"database_block_header_reserve_failed":{"message":"the block header placeholder could not be reserved in the staging buffer","remediation":"confirm the frame layout declaration declares the block header width and confirm the staging buffer was allocated before block assembly started"}}

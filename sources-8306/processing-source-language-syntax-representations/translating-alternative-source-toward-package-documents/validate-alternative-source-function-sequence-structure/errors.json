@@ -1,0 +1,54 @@
+{
+  "ipy-function-kind-invalid": {
+    "message": "an IPY function record begins with an unsupported kind",
+    "remediation": "use fn for a normal function or worker for a tail-chain worker"
+  },
+  "ipy-function-kind-missing": {
+    "message": "an IPY function record has no textual function kind",
+    "remediation": "add fn or worker as the first member of the five-member function record"
+  },
+  "ipy-function-name-collides-with-package": {
+    "message": "an IPY function name collides with the generated root package name",
+    "remediation": "rename the function, normally by using a purpose-specific implementation suffix, so its derived package differs from the root package"
+  },
+  "ipy-function-name-duplicate": {
+    "message": "two IPY function records use the same function name",
+    "remediation": "rename or remove the duplicate function named in detail"
+  },
+  "ipy-function-name-missing": {
+    "message": "an IPY function record has no non-empty textual function name",
+    "remediation": "provide a non-empty canonical function identifier as the second function member"
+  },
+  "ipy-function-parameter-duplicate": {
+    "message": "one function declares the same parameter more than once",
+    "remediation": "remove or rename the duplicate parameter identified in detail"
+  },
+  "ipy-function-parameter-name-missing": {
+    "message": "a function parameter is absent, empty, or not textual",
+    "remediation": "replace every parameter entry with a non-empty parameter name"
+  },
+  "ipy-function-return-type-missing": {
+    "message": "an IPY function has no non-empty textual return type",
+    "remediation": "provide the fourth function member, normally i64"
+  },
+  "ipy-function-shape-invalid": {
+    "message": "an IPY function record is not the required five-member sequence",
+    "remediation": "use [kind, name, parameters, return_type, body] and inspect the exact failed shape in detail"
+  },
+  "ipy-package-without-functions": {
+    "message": "the IPY package contains no functions",
+    "remediation": "provide at least one def or worker declaration"
+  },
+  "ipy-functions-structure-invalid": {
+    "message": "the IPY package functions member is not a sequence",
+    "remediation": "encode functions as a JSON sequence of five-member function records"
+  },
+  "ipy-function-parameters-invalid": {
+    "message": "an IPY function parameter definitions member is not a sequence",
+    "remediation": "encode the third function-record member as a JSON sequence of non-empty parameter names"
+  },
+  "ipy-function-body-invalid": {
+    "message": "an IPY function body member is not a sequence",
+    "remediation": "encode the fifth function-record member as a JSON sequence of supported pseudo-Python statements"
+  }
+}

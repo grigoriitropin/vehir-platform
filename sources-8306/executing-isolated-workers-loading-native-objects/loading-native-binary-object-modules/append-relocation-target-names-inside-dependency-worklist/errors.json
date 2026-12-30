@@ -1,0 +1,6 @@
+{
+  "push-dependency-worklist-overflow": {
+    "message": "the linker import-closure worklist buffer exceeded its capacity while pushing relocation targets",
+    "remediation": "reduce the dependency-closure fan-out, or raise the import-closure worklist capacity"
+  }
+}

@@ -1,0 +1,1 @@
+{"editing-scratch-materialization-failed":{"message":"The editable source scratch could not be materialized or validated.","remediation":"Inspect the reported pathname, restore a complete scratch with the matching published base, and retry without changing published sources."}}

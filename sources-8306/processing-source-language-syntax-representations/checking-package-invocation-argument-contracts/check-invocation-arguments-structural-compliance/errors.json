@@ -1,0 +1,6 @@
+{
+  "too_many_invocation_arguments": {
+    "message": "function invocation passes more than 4 arguments",
+    "remediation": "reduce the invocation_arguments length to 4 or fewer to satisfy ABI constraints"
+  }
+}

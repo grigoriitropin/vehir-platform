@@ -1,0 +1,1 @@
+{"native-boolean-branch-load-encoding-failed":{"message":"Could not encode the native Boolean branch condition load.","remediation":"Check the compiler buffer and declared condition slot."}}

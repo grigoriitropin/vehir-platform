@@ -1,0 +1,1 @@
+{"database_service_connection_item_decode_failed":{"message":"the connection work item handed to the database request dispatch step could not be decoded into a record operation request","remediation":"confirm the accepted connection carries one whole well-formed request document that the shared launch contract can decode before the dispatch step reads the work item"}}

@@ -1,0 +1,1 @@
+{"undeclared-variable-use":{"message":"a function uses a variable before any parameter, declaration, or result-producing instruction introduces it","remediation":"declare the variable before its first use or correct the referenced variable name"}}

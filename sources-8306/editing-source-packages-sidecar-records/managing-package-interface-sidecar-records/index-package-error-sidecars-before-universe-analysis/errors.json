@@ -1,0 +1,14 @@
+{
+  "error-sidecar-collector-returned-null": {
+    "message": "the error sidecar collector produced no result document",
+    "remediation": "verify the source inventory is non-empty and the sidecar collector is intact"
+  },
+  "error-sidecar-collector-locator-missing": {
+    "message": "the error sidecar collector result has no locator member",
+    "remediation": "verify the sidecar collector builds a locator mapping alongside any error_reply"
+  },
+  "error-sidecar-locator-global-store-failed": {
+    "message": "could not store the error-definition locator into the global slot",
+    "remediation": "verify the error-definition locator global slot is available for writing"
+  }
+}

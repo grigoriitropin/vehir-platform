@@ -1,0 +1,6 @@
+{
+  "package_parse_failed": {
+    "message": "package failed to parse as valid JSON",
+    "remediation": "correct the syntax errors in the .ipm file to satisfy JSON standards"
+  }
+}

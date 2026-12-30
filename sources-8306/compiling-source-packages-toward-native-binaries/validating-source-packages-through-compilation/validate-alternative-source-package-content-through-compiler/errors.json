@@ -1,0 +1,106 @@
+{
+  "ipy-package-path-missing": {
+    "message": "the candidate IPY package path pointer is null",
+    "remediation": "provide the complete absolute path ending in the package directory and matching .ipy filename"
+  },
+  "ipy-package-path-too-short": {
+    "message": "the candidate IPY package path is too short to contain a package name and .ipy suffix",
+    "remediation": "provide a complete absolute package filepath whose filename ends with .ipy"
+  },
+  "ipy-package-path-suffix-invalid": {
+    "message": "the candidate package filepath does not end with the required .ipy suffix",
+    "remediation": "change the candidate filepath suffix to .ipy"
+  },
+  "ipy-package-name-empty": {
+    "message": "the candidate filepath contains no package name before the .ipy suffix",
+    "remediation": "provide a non-empty package filename before .ipy"
+  },
+  "ipy-package-name-extraction-failed": {
+    "message": "the validator could not allocate, populate, or read the package-name buffer from the candidate filepath",
+    "remediation": "retry with a valid absolute filepath; inspect allocator and string-buffer failures if the error repeats"
+  },
+  "ipy-package-parent-directory-missing": {
+    "message": "the candidate filepath has no parent package directory component",
+    "remediation": "place the .ipy file inside a package directory"
+  },
+  "ipy-package-parent-directory-empty": {
+    "message": "the parent directory component immediately before the .ipy filename is empty",
+    "remediation": "provide a normalized filepath with a non-empty parent package directory"
+  },
+  "ipy-package-parent-name-extraction-failed": {
+    "message": "the validator could not allocate, populate, or read the parent-directory name buffer",
+    "remediation": "retry with a normalized absolute filepath; inspect allocator and string-buffer failures if the error repeats"
+  },
+  "ipy-package-directory-name-mismatch": {
+    "message": "the .ipy filename and its containing package directory have different identifiers",
+    "remediation": "rename the directory or file so both use the exact same package identifier"
+  },
+  "ipy-package-content-missing": {
+    "message": "the candidate IPY package content pointer is null",
+    "remediation": "provide the complete candidate IPY JSON document"
+  },
+  "ipy-package-content-empty": {
+    "message": "the candidate IPY package content is an empty string",
+    "remediation": "provide a non-empty IPY JSON document"
+  },
+  "ipy-package-malformed": {
+    "message": "the candidate IPY package content is not a decodable JSON document",
+    "remediation": "repair JSON syntax and provide build_type, description, and functions members"
+  },
+  "ipy-package-build-type-missing": {
+    "message": "the candidate IPY document has no build_type member",
+    "remediation": "add build_type with value library or tool"
+  },
+  "ipy-package-build-type-invalid": {
+    "message": "the candidate IPY build_type is not text or is neither library nor tool",
+    "remediation": "set build_type to the exact string library or tool"
+  },
+  "ipy-package-description-missing": {
+    "message": "the candidate IPY document has no description member",
+    "remediation": "add a non-empty textual description of the package purpose"
+  },
+  "ipy-package-description-invalid": {
+    "message": "the candidate IPY description member is not text",
+    "remediation": "encode description as a JSON string"
+  },
+  "ipy-package-description-empty": {
+    "message": "the candidate IPY description is empty",
+    "remediation": "provide a non-empty description of the package purpose"
+  },
+  "ipy-package-functions-missing": {
+    "message": "the candidate IPY document has no functions sequence",
+    "remediation": "add a functions sequence containing at least one valid function"
+  },
+  "ipy-package-lowering-produced-null": {
+    "message": "lowering the validated IPY document produced no derived package sequence",
+    "remediation": "inspect the IPY lowering implementation and the candidate function structures"
+  },
+  "ipy-package-lowering-error-detail-missing": {
+    "message": "IPY lowering marked the source document as failed but supplied no textual lowering detail",
+    "remediation": "fix the lowering path to preserve a concrete error detail before returning failure"
+  },
+  "ipy-package-lowering-failed": {
+    "message": "IPY lowering reported a concrete failure while deriving compiler package documents",
+    "remediation": "correct the source construct identified in the returned detail and retry"
+  },
+  "ipy-derived-document-count-mismatch": {
+    "message": "IPY lowering produced a different number of derived documents than the root package plus source functions require",
+    "remediation": "fix lowering so it emits exactly one root document and one document per source function"
+  },
+  "ipy-derived-document-missing": {
+    "message": "the derived package sequence contains a missing document element",
+    "remediation": "fix lowering so every derived sequence position contains a complete package document"
+  },
+  "ipy-derived-package-name-missing": {
+    "message": "a compiler-invalid derived document has no package_name for precise diagnostics",
+    "remediation": "ensure every derived IPM document carries its package_name before compiler validation"
+  },
+  "ipy-derived-package-validation-failed": {
+    "message": "a derived IPM package failed direct compiler structural or lowering validation",
+    "remediation": "inspect the named derived package and correct the IPY lowering output that produced it"
+  },
+  "ipy-validation-context-write-failed": {
+    "message": "the validated package identifier could not be stored in the caller-provided validation context",
+    "remediation": "provide a writable validation context with slot zero available"
+  }
+}

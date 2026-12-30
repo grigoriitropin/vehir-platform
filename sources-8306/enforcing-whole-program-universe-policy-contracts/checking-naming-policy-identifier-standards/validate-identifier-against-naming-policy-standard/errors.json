@@ -1,0 +1,14 @@
+{
+  "identifier-validation-request-decode-failed": {
+    "message": "the identifier validation request could not be decoded into a JSON object",
+    "remediation": "send one valid JSON object containing a name field"
+  },
+  "identifier-validation-name-field-missing": {
+    "message": "the identifier validation request does not contain the required name field",
+    "remediation": "add name as the identifier text to validate"
+  },
+  "identifier-validation-name-value-not-text": {
+    "message": "the identifier validation request name field is not a text value",
+    "remediation": "replace name with an identifier encoded as text"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "unknown_error_name_at_call_site": {
+    "message": "error name not present in the catalog",
+    "remediation": "add the entry to error-message-catalog or fix the name passed to the reporter"
+  }
+}

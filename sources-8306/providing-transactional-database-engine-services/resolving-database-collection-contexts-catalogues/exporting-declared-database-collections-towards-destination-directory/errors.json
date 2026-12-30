@@ -1,0 +1,1 @@
+{"exported-collection-current-state-refused":{"message":"the collection export was refused at one of its stages and the negative stage code is carried in the detail","remediation":"inspect the database service journal for the stage that refused and correct the collection storage"}}

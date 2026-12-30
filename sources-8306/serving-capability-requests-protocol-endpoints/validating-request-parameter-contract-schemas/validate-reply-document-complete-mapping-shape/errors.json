@@ -1,0 +1,14 @@
+{
+  "tool-reply-invalid-json": {
+    "message": "tool reply is not a single valid JSON document",
+    "remediation": "the tool must return exactly one JSON object as its complete reply"
+  },
+  "tool-reply-not-object": {
+    "message": "tool reply must be a single JSON object",
+    "remediation": "the tool must return a JSON object as its reply, not an array, string, number, or null"
+  },
+  "tool-reply-trailing-content": {
+    "message": "tool reply contains trailing content after the JSON object",
+    "remediation": "the tool must return exactly one JSON object with no trailing bytes"
+  }
+}

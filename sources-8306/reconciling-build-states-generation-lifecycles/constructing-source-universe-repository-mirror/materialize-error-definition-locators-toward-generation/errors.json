@@ -1,0 +1,46 @@
+{
+  "error-definition-locator-global-missing": {
+    "message": "the error-definition locator global value has not been provided before locator materialization",
+    "remediation": "run the sidecar indexer before locator materialization so the locator global is populated"
+  },
+  "error-definition-locator-directory-path-construction-failed": {
+    "message": "could not construct the generation-local error-definitions directory path",
+    "remediation": "verify the generation directory path is valid and writable"
+  },
+  "error-definition-locator-directory-create-failed": {
+    "message": "could not create the generation-local error-definitions directory",
+    "remediation": "verify the generation directory exists and the error-definitions subdirectory can be created"
+  },
+  "error-definition-locator-empty": {
+    "message": "the error-definition locator carries no sidecar entries",
+    "remediation": "run the sidecar indexer against packages that declare at least one errors.json sidecar"
+  },
+  "error-definition-locator-name-missing": {
+    "message": "a locator entry has no error-code key name",
+    "remediation": "ensure every sidecar collector entry is keyed by its error code"
+  },
+  "error-definition-locator-name-unsafe": {
+    "message": "an error code contains characters unsafe as a locator leaf",
+    "remediation": "restrict error codes to single path-safe leaf names with no slash or traversal characters"
+  },
+  "error-definition-locator-sidecar-path-missing": {
+    "message": "a locator entry has no sidecar path string",
+    "remediation": "ensure every locator entry carries the content-addressed sidecar path of its owning package"
+  },
+  "error-definition-locator-sidecar-hash-failed": {
+    "message": "could not compute the content address of a sidecar path",
+    "remediation": "verify the sidecar path exists in the object store and is content-addressable"
+  },
+  "error-definition-locator-target-path-construction-failed": {
+    "message": "could not construct the content-addressed target path for a sidecar",
+    "remediation": "verify the object directory is valid and the sidecar content address is correct"
+  },
+  "error-definition-locator-link-path-construction-failed": {
+    "message": "could not construct the locator link path for an error code",
+    "remediation": "verify the error-definitions directory path and the error code are valid"
+  },
+  "error-definition-locator-symbolic-link-failed": {
+    "message": "could not create the symbolic link from an error code to its sidecar",
+    "remediation": "verify the error-definitions directory is writable and no link with that name already exists"
+  }
+}

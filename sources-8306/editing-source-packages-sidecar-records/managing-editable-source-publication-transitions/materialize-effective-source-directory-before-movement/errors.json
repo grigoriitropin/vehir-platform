@@ -1,0 +1,1 @@
+{"effective-source-directory-materialization-failed":{"message":"The selected effective source directory could not be prepared for movement.","remediation":"Preserve the source delta and inspect the reported directory or capture stage before retrying."}}

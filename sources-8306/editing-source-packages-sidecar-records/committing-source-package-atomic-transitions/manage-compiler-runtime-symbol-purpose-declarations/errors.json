@@ -1,0 +1,1 @@
+{"compiler-runtime-symbol-role-invalid":{"message":"A compiler runtime symbol role has no unique source provider with the required calling signature.","remediation":"Inspect the reported role declaration, restore exactly one compatible provider, and retry without changing the compiler checks."}}

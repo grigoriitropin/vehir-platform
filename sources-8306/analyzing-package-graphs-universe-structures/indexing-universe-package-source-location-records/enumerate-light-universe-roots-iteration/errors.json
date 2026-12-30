@@ -1,0 +1,1 @@
+{"source-inventory-root-enumeration-failed":{"message":"A declared source root directory could not be enumerated.","remediation":"Restore the declared source root and retry source capture; never accept a partial inventory."}}

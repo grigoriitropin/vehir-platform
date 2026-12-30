@@ -1,0 +1,1 @@
+{"source-directory-transition-authorization-refused":{"message":"A source directory transition endpoint is outside the authorized editing location.","remediation":"Resolve both endpoints inside the editable source tree before changing filesystem entries."}}

@@ -1,0 +1,1 @@
+{"editing-scratch-source-manifest-mismatch":{"message":"The effective or frozen source tree differs from the build source manifest.","remediation":"Preserve the editing delta and rebuild from its current contents before publication."}}

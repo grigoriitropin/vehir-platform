@@ -1,0 +1,1 @@
+{"database_catalogue_entry_selection_failed":{"message":"catalogue rows matching the declared criterion could not be selected","remediation":"verify the catalogue table carries the expected members and rebuild"}}

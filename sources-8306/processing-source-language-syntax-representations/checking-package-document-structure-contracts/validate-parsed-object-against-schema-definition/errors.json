@@ -1,0 +1,6 @@
+{
+  "unknown_key": {
+    "message": "object carries a key not listed in schema",
+    "remediation": "remove the unknown key or register it in the official schema catalog"
+  }
+}

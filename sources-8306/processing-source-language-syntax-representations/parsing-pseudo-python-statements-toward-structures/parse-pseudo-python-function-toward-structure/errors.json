@@ -1,0 +1,70 @@
+{
+  "pseudo-python-function-colon-invalid": {
+    "message": "expected ':' at the end of the def header, but found a different token",
+    "remediation": "def headers end with a colon before the indented body: def foo(x) -> i64: then a newline and 2-space indentation"
+  },
+  "pseudo-python-function-colon-missing": {
+    "message": "the def header ended without its closing ':'",
+    "remediation": "add ':' after the return type, then start the body on a new indented line"
+  },
+  "pseudo-python-function-kind-invalid": {
+    "message": "the top-level declaration must start with 'def' or 'worker', but started with something else",
+    "remediation": "start every package declaration with 'def name(params) -> i64:' or 'worker name(param):'; check for stray tokens or missing newlines between declarations"
+  },
+  "pseudo-python-function-left-parenthesis-missing": {
+    "message": "expected '(' after the function name in the def header",
+    "remediation": "write the parameter list in parentheses: def name(param1, param2) -> i64:"
+  },
+  "pseudo-python-function-name-missing": {
+    "message": "expected a function name immediately after 'def'",
+    "remediation": "write a hyphenated identifier after def: def my-function-name(param) -> i64:"
+  },
+  "pseudo-python-function-return-arrow-invalid": {
+    "message": "expected '->' between the parameter list and the return type, but found a different token",
+    "remediation": "def headers follow the pattern: def name(param1, param2) -> i64:  — write '->' then the return type, then ':'"
+  },
+  "pseudo-python-function-return-type-missing": {
+    "message": "the def header has '->' but no return type after it",
+    "remediation": "write an identifier type after '->': def foo(x) -> i64: — the type must be an identifier such as i64 or str"
+  },
+  "pseudo-python-function-return-type-invalid": {
+    "message": "the token after '->' is not a valid return type identifier",
+    "remediation": "write an identifier type after '->': def foo(x) -> i64: — not a number, operator, or punctuation"
+  },
+  "pseudo-python-function-return-arrow-missing": {
+    "message": "the def header ended before the required '->' return arrow",
+    "remediation": "add '->' and a return type before the colon, for example: def foo(x) -> i64:"
+  },
+  "pseudo-python-function-start-token-missing": {
+    "message": "the function parser was invoked beyond the available token sequence",
+    "remediation": "ensure the tokenizer emits EOF and the caller passes a valid cursor"
+  },
+  "pseudo-python-worker-colon-invalid": {
+    "message": "expected ':' at the end of the worker header, but found a different token",
+    "remediation": "worker headers end with a colon before the indented body: worker name(param): then a newline and indentation"
+  },
+  "pseudo-python-worker-colon-missing": {
+    "message": "the worker header ended without its closing ':'",
+    "remediation": "add ':' after the worker parameter list, then start the body on a new indented line"
+  },
+  "pseudo-python-worker-left-parenthesis-missing": {
+    "message": "expected '(' after the worker name",
+    "remediation": "write the single request parameter in parentheses: worker name(param):"
+  },
+  "pseudo-python-worker-name-missing": {
+    "message": "expected a worker name immediately after 'worker'",
+    "remediation": "write a hyphenated identifier after worker: worker my-worker-name(param):"
+  },
+  "pseudo-python-worker-parameter-missing": {
+    "message": "expected exactly one request parameter inside the worker parentheses",
+    "remediation": "provide exactly one parameter name: worker name(request):"
+  },
+  "pseudo-python-worker-right-parenthesis-invalid": {
+    "message": "expected ')' after the worker request parameter",
+    "remediation": "close the parameter list: worker name(param): then the colon"
+  },
+  "pseudo-python-worker-right-parenthesis-missing": {
+    "message": "the worker header ended before its closing ')'",
+    "remediation": "add ')' after the worker request parameter, then ':'"
+  }
+}

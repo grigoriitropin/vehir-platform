@@ -1,0 +1,14 @@
+{
+  "package-branch-depth-exceeded": {
+    "message": "package conditional branch nesting exceeds the supported validation and compilation depth",
+    "remediation": "split nested control flow into helper functions so no instruction block exceeds six conditional branch levels"
+  },
+  "package_not_an_object": {
+    "message": "package top level is not a JSON object",
+    "remediation": "ensure the .ipm file starts and ends with curly braces forming one object"
+  },
+  "validate-package-document-parse-failed": {
+    "message": "the package document passed to complete structure validation is null",
+    "remediation": "ensure the package source parses into a non-null JSON document before structural validation"
+  }
+}

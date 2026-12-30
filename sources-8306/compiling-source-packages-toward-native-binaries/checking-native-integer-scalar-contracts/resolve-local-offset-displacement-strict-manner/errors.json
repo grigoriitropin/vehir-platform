@@ -1,0 +1,6 @@
+{
+  "undeclared_variable": {
+    "message": "instruction names an undeclared variable",
+    "remediation": "define the variable using variable_declaration before referencing it in an instruction"
+  }
+}

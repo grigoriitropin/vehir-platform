@@ -1,0 +1,1 @@
+{"forbidden-mode-downgrade":{"message":"forbidden enforcement mode downgrade","remediation":"only warning to ratchet, warning to active, ratchet to active are allowed"}}

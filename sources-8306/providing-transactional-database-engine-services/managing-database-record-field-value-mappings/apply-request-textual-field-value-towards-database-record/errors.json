@@ -1,0 +1,1 @@
+{"database_service_record_field_application_failed":{"message":"the database service refused to carry a declared record field value into a record mapping as a textual field value","remediation":"name the field exactly as the collection field contract names it and give the value the text form the request carries, never a value the field family cannot carry"}}

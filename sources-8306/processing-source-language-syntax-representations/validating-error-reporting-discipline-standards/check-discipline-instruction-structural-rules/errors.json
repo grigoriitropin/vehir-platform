@@ -1,0 +1,14 @@
+{
+  "discipline_exit_syscall_outside_allowlist": {
+    "message": "a function outside the termination allowlist invokes kernel exit syscall 60",
+    "remediation": "return a structured error to the caller; only explicitly allowlisted runtime termination entries may invoke syscall 60"
+  },
+  "discipline_raw_argv_access_outside_runtime_entry": {
+    "message": "a function outside the runtime entry reads the raw process argument vector",
+    "remediation": "receive the launch input parameter and decode it through the launch-request contract instead of reading argv"
+  },
+  "discipline_raw_stdin_read_outside_runtime_entry": {
+    "message": "a function outside the raw-input allowlist calls the legacy stdin reader",
+    "remediation": "receive input through the launch contract; only explicitly allowlisted compiler or runtime entries may read stdin directly"
+  }
+}

@@ -1,0 +1,1 @@
+{"database_field_contract_declaration_decode_failed":{"message":"declarative field contract rows could not be decoded","remediation":"correct the field contract row literal so it is valid JSON and rebuild"}}

@@ -1,0 +1,6 @@
+{
+  "ipy-return-expression-unsupported": {
+    "message": "IPY return expression head is not supported by the return lowerer; only literal, variable, JSON, or call expressions are lowered",
+    "remediation": "rewrite the return statement so its expression is a literal, a declared variable, a JSON object, or a function call"
+  }
+}

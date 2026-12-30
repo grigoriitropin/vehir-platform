@@ -1,0 +1,1 @@
+{"source-anchor-sidecar-materialization-failed":{"message":"Published source anchor sidecars could not be preserved in the editing delta.","remediation":"Inspect the reported anchor sidecar and retry without publishing an incomplete anchor."}}

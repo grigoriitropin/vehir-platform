@@ -1,0 +1,14 @@
+{
+  "branch-expansion-parent-context-counter-missing": {
+    "message": "the parent expansion context passed to branch expansion has no temporary counter field",
+    "remediation": "pass a context built by the concise expansion context constructor that owns a counter field"
+  },
+  "branch-expansion-child-context-counter-missing": {
+    "message": "the freshly created child expansion context has no temporary counter field",
+    "remediation": "the context constructor failed to attach the counter; verify the concise expansion context constructor is intact"
+  },
+  "branch-body-expansion-failed": {
+    "message": "the conditional branch body statements could not be expanded and the child context carried no error code",
+    "remediation": "inspect the branch body statements for an unsupported concise statement form"
+  }
+}

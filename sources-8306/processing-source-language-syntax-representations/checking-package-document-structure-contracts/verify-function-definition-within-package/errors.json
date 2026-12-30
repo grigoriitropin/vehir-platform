@@ -1,0 +1,14 @@
+{
+  "function_not_an_object": {
+    "message": "a function definition entry is not a JSON object",
+    "remediation": "ensure every value in the function_definitions object is a JSON object"
+  },
+  "parameter_not_an_object": {
+    "message": "parameter definition entry is not a JSON object",
+    "remediation": "ensure every entry in the parameter_definitions array is a JSON object"
+  },
+  "too_many_parameters": {
+    "message": "function declares more than 4 parameters",
+    "remediation": "reduce the parameter_definitions length to 4 or fewer to satisfy ABI constraints"
+  }
+}

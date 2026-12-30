@@ -1,0 +1,6 @@
+{
+  "mcp-kernel-generation-snapshot-unavailable": {
+    "message": "the MCP service could not snapshot its kernel generation before accepting traffic",
+    "remediation": "verify that current points to a valid generation and restart the MCP service from that generation"
+  }
+}

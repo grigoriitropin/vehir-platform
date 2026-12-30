@@ -1,0 +1,1 @@
+{"database_service_endpoint_declaration_decode_failed":{"message":"the declared database service endpoint settings could not be decoded","remediation":"restore the endpoint settings declaration text so it forms one valid JSON mapping carrying the port bytes, the accept backlog, the maximum request octets and the readiness poll timeout"}}

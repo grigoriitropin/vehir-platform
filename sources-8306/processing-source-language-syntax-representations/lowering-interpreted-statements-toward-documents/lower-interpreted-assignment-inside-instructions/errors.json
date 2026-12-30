@@ -1,0 +1,6 @@
+{
+  "ipy-assignment-expression-unsupported": {
+    "message": "IPY assignment right-hand side is not supported by the assignment lowerer; only literal, variable, arithmetic, and call expressions are lowered",
+    "remediation": "rewrite the assignment so its right-hand side is a literal, a declared variable, an arithmetic expression, or a function call"
+  }
+}

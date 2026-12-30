@@ -1,0 +1,1 @@
+{"generation-history-diff-package-not-found":{"message":"the package named in detail is absent from both generations being compared","remediation":"check the package name spelling, or compare generations where the package exists in at least one of them"}}

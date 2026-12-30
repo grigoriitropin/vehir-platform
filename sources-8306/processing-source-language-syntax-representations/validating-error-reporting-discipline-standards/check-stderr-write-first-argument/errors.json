@@ -1,0 +1,6 @@
+{
+  "raw_stderr_write_outside_reporter": {
+    "message": "direct stderr write outside the error reporter package",
+    "remediation": "route the message through report_error_and_count or report_error_and_exit instead of writing to file descriptor 2"
+  }
+}

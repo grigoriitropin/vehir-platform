@@ -1,0 +1,6 @@
+{
+  "alternative-source-derived-objects-directory-create-failed": {
+    "message": "could not create the generation-local derived-objects directory for alternative-source packages",
+    "remediation": "verify the generation root directory exists and is writable, and that the derived-objects subdirectory can be created"
+  }
+}

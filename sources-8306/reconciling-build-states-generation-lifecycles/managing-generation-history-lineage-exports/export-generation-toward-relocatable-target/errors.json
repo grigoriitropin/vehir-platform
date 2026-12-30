@@ -1,0 +1,22 @@
+{
+  "export-generation-request-decode-failed": {
+    "message": "the export-generation request could not be decoded into a JSON object",
+    "remediation": "send one valid JSON object containing generation and destination_root"
+  },
+  "export-generation-target-number-invalid": {
+    "message": "the export-generation request specifies an invalid generation number",
+    "remediation": "provide a valid positive integer generation number"
+  },
+  "export-generation-destination-root-field-missing": {
+    "message": "the export-generation request does not contain the required destination_root field",
+    "remediation": "add destination_root as a text field naming the relocatable target root directory"
+  },
+  "export-generation-target-status-rejected": {
+    "message": "the requested generation is not evaluated as stable",
+    "remediation": "only stable generations can be exported"
+  },
+  "export-generation-history-response-decode-failed": {
+    "message": "the generation history response could not be decoded into a JSON object",
+    "remediation": "inspect generation history output and retry"
+  }
+}

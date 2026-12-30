@@ -1,0 +1,6 @@
+{
+  "self_call_not_in_tail_position": {
+    "message": "self-recursive call is not in tail position",
+    "remediation": "place self-recursive function_invocation calls only in the final tail position"
+  }
+}

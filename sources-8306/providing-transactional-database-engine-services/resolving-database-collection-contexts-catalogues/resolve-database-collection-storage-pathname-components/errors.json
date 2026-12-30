@@ -1,0 +1,1 @@
+{"database_storage_path_derivation_failed":{"message":"the storage pathname components for the collection could not be derived from the boot provided store location and the declared leaf labels","remediation":"confirm the engine settings row declares every leaf label and confirm the store location was published into the loader environment before the engine ran"}}

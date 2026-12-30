@@ -1,0 +1,10 @@
+{
+  "alternative-source-derived-source-read-failed": {
+    "message": "an alternative source package file could not be read during derived package materialization",
+    "remediation": "verify the alternative source path is readable and the file exists"
+  },
+  "alternative-source-derived-source-parse-failed": {
+    "message": "an alternative source package file failed to parse as valid JSON during derived package materialization",
+    "remediation": "correct the JSON syntax errors in the alternative source file"
+  }
+}

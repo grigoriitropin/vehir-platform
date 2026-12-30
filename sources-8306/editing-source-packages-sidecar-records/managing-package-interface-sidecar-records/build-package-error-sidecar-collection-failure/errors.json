@@ -1,0 +1,6 @@
+{
+  "package-error-sidecar-collection-failed": {
+    "message": "collecting the package-local error sidecars for the reconciling generation failed",
+    "remediation": "inspect the detail for the specific collection failure and ensure every package errors.json is valid and reachable"
+  }
+}

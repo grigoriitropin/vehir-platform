@@ -1,0 +1,6 @@
+{
+  "enqueue-compilation-worklist-overflow": {
+    "message": "the per-worker lowering worklist stack exceeded its fixed capacity",
+    "remediation": "reduce the nesting depth of the function being lowered, or raise the compile worker worklist capacity"
+  }
+}

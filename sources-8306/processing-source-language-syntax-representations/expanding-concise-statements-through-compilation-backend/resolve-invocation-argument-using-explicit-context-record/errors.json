@@ -1,0 +1,10 @@
+{
+  "resolve-invocation-argument-kind-unsupported": {
+    "message": "invocation argument kind is not one of var, int, str, or a primitive mapping form",
+    "remediation": "use a supported argument kind: var, int, str, a literal number/string mapping, or a nested value mapping"
+  },
+  "resolve-invocation-argument-mapping-representation-missing": {
+    "message": "an invocation argument mapping carries no short string field and no wrapped value field",
+    "remediation": "give the mapping either a text field named s or a nested argument mapping under value"
+  }
+}

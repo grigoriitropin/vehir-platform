@@ -1,0 +1,10 @@
+{
+  "return-statement-expansion-context-output-sequence-missing": {
+    "message": "the return statement expansion context does not carry an instruction output sequence",
+    "remediation": "pass a context built by the concise expansion context constructor that owns an instructions sequence"
+  },
+  "return-statement-payload-resolution-failed": {
+    "message": "the concise return payload could not be resolved to a concrete argument",
+    "remediation": "make the return payload a supported invocation argument form: var, int, str, a literal mapping, or a nested value mapping"
+  }
+}

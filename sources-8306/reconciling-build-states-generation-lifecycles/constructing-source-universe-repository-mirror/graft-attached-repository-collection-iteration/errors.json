@@ -1,0 +1,6 @@
+{
+  "graft-attached-repository-name-policy-violation": {
+    "message": "an attached repository name violates the naming policy during graft-attached-repository collection iteration",
+    "remediation": "rename the repository entry so every hyphen or underscore separated word has at least five letters or is an allowlisted abbreviation"
+  }
+}

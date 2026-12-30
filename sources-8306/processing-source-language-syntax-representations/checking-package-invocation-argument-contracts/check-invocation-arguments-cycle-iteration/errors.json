@@ -1,0 +1,18 @@
+{
+  "argument_not_an_object": {
+    "message": "an invocation_arguments entry is not a JSON object",
+    "remediation": "replace the malformed invocation_arguments element with an object containing kind and value fields"
+  },
+  "invocation_variable_argument_value_not_text": {
+    "message": "an invocation argument with kind var carries a non-textual value",
+    "remediation": "set value to the declared variable name as a JSON string when kind is var"
+  },
+  "invocation_integer_argument_value_not_number": {
+    "message": "an invocation argument with kind int carries a non-numeric value",
+    "remediation": "set value to a JSON number when kind is int"
+  },
+  "invocation_argument_kind_unsupported": {
+    "message": "an invocation argument uses a kind other than var or int",
+    "remediation": "set kind to var for a variable-name string or int for a numeric literal"
+  }
+}

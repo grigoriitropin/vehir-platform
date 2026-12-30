@@ -1,0 +1,1 @@
+{"database_storage_block_read_failed":{"message":"the stored block could not be read back intact at the recorded offset","remediation":"inspect the reported descriptor or operating system reason, confirm the recorded offset really points at a block start, and confirm the caller supplied enough scratch room for the declared block"}}

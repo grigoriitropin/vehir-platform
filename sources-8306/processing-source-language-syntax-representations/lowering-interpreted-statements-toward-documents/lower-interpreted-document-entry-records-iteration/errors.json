@@ -1,0 +1,10 @@
+{
+  "ipy-json-expression-unsupported": {
+    "message": "IPY return json contains an unsupported value expression",
+    "remediation": "use either a literal expression or a declared variable expression as the JSON member value"
+  },
+  "ipy-json-variable-category-unknown": {
+    "message": "IPY return json references a variable whose scalar category is unknown",
+    "remediation": "declare the variable through a parameter or assignment before returning it as a JSON member value"
+  }
+}
